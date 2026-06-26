@@ -1,0 +1,13 @@
+{
+	"files.associations": {
+		"vector": "cpp",
+		"iostream": "cpp",
+		"new": "cpp"
+	},
+	"github.copilot.enable": {
+		"*": false,
+		"plaintext": false,
+		"markdown": false,
+		"scminput": false
+	}
+}

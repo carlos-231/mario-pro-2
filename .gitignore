@@ -1,0 +1,13 @@
+# Objetos compilados y ejecutables
+*.o
+mario_pro_2
+
+# Archivos comprimidos y copias de seguridad
+*.tgz
+*.tar.gz
+*.zip
+
+# Archivos temporales de compilación o del sistema
+.DS_Store
+*.swp
+*~
